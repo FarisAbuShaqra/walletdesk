@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1116" height="744" viewBox="0 0 1116 744" font-family="Segoe UI, Arial, sans-serif" role="img">
+<title>WalletDesk portfolio · Synthetic data</title>
+<defs>
+<linearGradient id="haze" x2="1" y2="1"><stop stop-color="#211b32"/><stop offset=".47" stop-color="#0c0c11"/><stop offset="1" stop-color="#100e18"/></linearGradient>
+<linearGradient id="panel" x2="1" y2=".8"><stop stop-color="#29223e"/><stop offset=".62" stop-color="#211b30"/><stop offset="1" stop-color="#3b2762"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1116" height="744" rx="20" fill="url(#haze)" stroke="none"/>
+<rect x="30" y="22" width="40" height="40" rx="12" fill="#c0acff" stroke="none"/>
+<path d="M40 35h20v16H40zM41 40h18M44 46h5" fill="none" stroke="#241736" stroke-width="2.3" stroke-linejoin="round"/>
+<text x="83" y="50" font-size="25" font-weight="700" fill="#f3f2fa" text-anchor="start">WalletDesk</text>
+<text x="878" y="48" font-size="15" font-weight="700" fill="#c0acff" text-anchor="end">SYNTHETIC DATA</text>
+<circle cx="914" cy="42" r="5" fill="#c0acff"/>
+<text x="930" y="48" font-size="18" font-weight="400" fill="#f3f2fa" text-anchor="start">Solana mainnet</text>
+<rect x="30" y="82" width="1056" height="1" rx="0" fill="#32313f" stroke="none"/>
+<text x="30" y="127" font-size="30" font-weight="700" fill="#f3f2fa" text-anchor="start">Portfolio overview</text>
+<text x="30" y="155" font-size="17" font-weight="400" fill="#b8b6cc" text-anchor="start">Last complete refresh · 10:42 AM</text>
+<rect x="963" y="110" width="123" height="38" rx="10" fill="#22222e" stroke="#393847"/>
+<text x="1024.5" y="135" font-size="16" font-weight="600" fill="#f3f2fa" text-anchor="middle">Refresh</text>
+<rect x="30" y="181" width="350" height="193" rx="20" fill="url(#panel)" stroke="#514068"/>
+<text x="53" y="220" font-size="16" font-weight="700" fill="#dacaff" text-anchor="start">ESTIMATED PORTFOLIO · USD</text>
+<text x="53" y="279" font-size="42" font-weight="700" fill="#f3f2fa" text-anchor="start">$2,200.00</text>
+<text x="53" y="316" font-size="17" font-weight="400" fill="#b8b6cc" text-anchor="start">SOL + CHEN only</text>
+<text x="53" y="340" font-size="17" font-weight="400" fill="#b8b6cc" text-anchor="start">Indicative prices</text>
+<svg viewBox="0 0 340 240" width="151" height="107" x="228" y="263" opacity=".85" aria-hidden="true"><defs><linearGradient id="lid" x2="1" y2="1"><stop stop-color="#dfd1ff"></stop><stop offset=".44" stop-color="#a68aff"></stop><stop offset="1" stop-color="#5034a0"></stop></linearGradient><linearGradient id="edge"><stop stop-color="#49326e"></stop><stop offset=".53" stop-color="#d9c2ff"></stop><stop offset="1" stop-color="#7452c4"></stop></linearGradient></defs><ellipse cx="170" cy="139" rx="112" ry="48" stroke="#c7b4ff" stroke-opacity=".11" fill="none" transform="rotate(-18 170 139)"></ellipse><ellipse cx="170" cy="139" rx="135" ry="64" stroke="#c7b4ff" stroke-opacity=".11" fill="none" transform="rotate(-18 170 139)"></ellipse><ellipse cx="170" cy="139" rx="158" ry="80" stroke="#c7b4ff" stroke-opacity=".11" fill="none" transform="rotate(-18 170 139)"></ellipse><ellipse cx="170" cy="139" rx="181" ry="96" stroke="#c7b4ff" stroke-opacity=".11" fill="none" transform="rotate(-18 170 139)"></ellipse><ellipse cx="170" cy="139" rx="204" ry="112" stroke="#c7b4ff" stroke-opacity=".11" fill="none" transform="rotate(-18 170 139)"></ellipse><g transform="translate(0 68)"><path d="M64 82Q63 75 73 71L180 27Q189 23 198 28L274 66Q281 69 281 78V86Q281 93 270 98L162 141Q153 145 144 140L70 102Q64 99 64 92Z" fill="url(#edge)"></path><path d="M70 76L181 31Q188 28 198 33L275 72Q284 78 271 84L161 129Q152 132 144 128L70 90Q57 82 70 76Z" fill="#31254f" stroke="#e9ddff" stroke-opacity=".6"></path></g><g transform="translate(0 34)"><path d="M64 82Q63 75 73 71L180 27Q189 23 198 28L274 66Q281 69 281 78V86Q281 93 270 98L162 141Q153 145 144 140L70 102Q64 99 64 92Z" fill="url(#edge)"></path><path d="M70 76L181 31Q188 28 198 33L275 72Q284 78 271 84L161 129Q152 132 144 128L70 90Q57 82 70 76Z" fill="#31254f" stroke="#e9ddff" stroke-opacity=".6"></path></g><g transform="translate(0 0)"><path d="M64 82Q63 75 73 71L180 27Q189 23 198 28L274 66Q281 69 281 78V86Q281 93 270 98L162 141Q153 145 144 140L70 102Q64 99 64 92Z" fill="url(#edge)"></path><path d="M70 76L181 31Q188 28 198 33L275 72Q284 78 271 84L161 129Q152 132 144 128L70 90Q57 82 70 76Z" fill="url(#lid)" stroke="#e9ddff" stroke-opacity=".6"></path></g><path d="M132 79l70-28 12 6-70 28zm11 13 70-28 12 6-70 28zm11 13 70-28 12 6-70 28z" fill="#2d2049" opacity=".8"></path></svg>
+<rect x="396" y="181" width="275" height="193" rx="20" fill="#17171f" stroke="#32313f"/>
+<rect x="416" y="277" width="235" height="1" rx="0" fill="#32313f" stroke="none"/>
+<circle cx="438" cy="230" r="22" fill="#0c0c11"/>
+<path d="M429 220h22l-4 5h-22z" fill="#74edc9"/>
+<path d="M429 228h22l-4 5h-22z" fill="#8db9ef"/>
+<path d="M429 236h22l-4 5h-22z" fill="#ae83ff"/>
+<text x="475" y="211" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">SOL holdings</text>
+<text x="475" y="240" font-size="26" font-weight="700" fill="#f3f2fa" text-anchor="start">16</text>
+<text x="475" y="263" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">USD 100 / SOL</text>
+<circle cx="438" cy="325" r="22" fill="#392852"/>
+<text x="438" y="333" font-size="22" font-weight="700" fill="#c0acff" text-anchor="middle">C</text>
+<text x="475" y="306" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">CHEN holdings</text>
+<text x="475" y="335" font-size="26" font-weight="700" fill="#f3f2fa" text-anchor="start">120,000</text>
+<text x="475" y="358" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">USD 0.005 / CHEN</text>
+<rect x="687" y="181" width="399" height="193" rx="20" fill="#17171f" stroke="#32313f"/>
+<text x="710" y="222" font-size="27" font-weight="700" fill="#f3f2fa" text-anchor="start">3</text>
+<text x="710" y="247" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">Registered</text>
+<text x="815" y="222" font-size="27" font-weight="700" fill="#f3f2fa" text-anchor="start">3</text>
+<text x="815" y="247" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">Funded</text>
+<text x="903" y="222" font-size="27" font-weight="700" fill="#f3f2fa" text-anchor="start">0</text>
+<text x="903" y="247" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">Empty</text>
+<text x="980" y="222" font-size="27" font-weight="700" fill="#f3f2fa" text-anchor="start">0</text>
+<text x="980" y="247" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">Unknown</text>
+<text x="710" y="288" font-size="20" font-weight="600" fill="#f3f2fa" text-anchor="start">CHEN distribution</text>
+<rect x="710" y="305" width="174" height="16" rx="3" fill="#c8b4ff" stroke="none"/>
+<circle cx="716" cy="347" r="5" fill="#c8b4ff"/>
+<text x="728" y="353" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">Atlas · 50%</text>
+<rect x="886" y="305" width="103.6" height="16" rx="3" fill="#8973ef" stroke="none"/>
+<circle cx="831" cy="347" r="5" fill="#8973ef"/>
+<text x="843" y="353" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">Iris · 30%</text>
+<rect x="991.6" y="305" width="68.4" height="16" rx="3" fill="#68d3c1" stroke="none"/>
+<circle cx="946" cy="347" r="5" fill="#68d3c1"/>
+<text x="958" y="353" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">Orion · 20%</text>
+<text x="30" y="438" font-size="26" font-weight="700" fill="#f3f2fa" text-anchor="start">Wallets</text>
+<rect x="133" y="412" width="34" height="30" rx="15" fill="#302743" stroke="none"/>
+<text x="150" y="433" font-size="17" font-weight="700" fill="#c0acff" text-anchor="middle">3</text>
+<rect x="615" y="405" width="101" height="38" rx="10" fill="#22222e" stroke="#393847"/>
+<text x="665.5" y="430" font-size="16" font-weight="600" fill="#f3f2fa" text-anchor="middle">History</text>
+<rect x="726" y="405" width="125" height="38" rx="10" fill="#22222e" stroke="#393847"/>
+<text x="788.5" y="430" font-size="16" font-weight="600" fill="#f3f2fa" text-anchor="middle">Distribute</text>
+<rect x="861" y="405" width="225" height="38" rx="10" fill="#c0acff" stroke="#c0acff"/>
+<text x="973.5" y="430" font-size="16" font-weight="600" fill="#211634" text-anchor="middle">+   Monitor address</text>
+<rect x="30" y="467" width="344" height="247" rx="18" fill="#17171f" stroke="#32313f"/>
+<rect x="50" y="488" width="49" height="49" rx="14" fill="#302743" stroke="none"/>
+<text x="74" y="520" font-size="20" font-weight="700" fill="#c0acff" text-anchor="middle">01</text>
+<text x="113" y="508" font-size="21" font-weight="700" fill="#f3f2fa" text-anchor="start">Atlas</text>
+<text x="113" y="533" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">DEMO1…00001</text>
+<text x="353" y="513" font-size="22" font-weight="600" fill="#f3f2fa" text-anchor="end">$1,150.00</text>
+<rect x="50" y="553" width="304" height="1" rx="0" fill="#32313f" stroke="none"/>
+<text x="50" y="583" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">SOL</text>
+<text x="50" y="609" font-size="21" font-weight="600" fill="#f3f2fa" text-anchor="start">8.5</text>
+<text x="142" y="583" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">CHEN</text>
+<text x="142" y="609" font-size="21" font-weight="600" fill="#f3f2fa" text-anchor="start">60,000</text>
+<text x="354" y="583" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="end">CHEN share</text>
+<text x="354" y="609" font-size="19" font-weight="600" fill="#f3f2fa" text-anchor="end">50%</text>
+<rect x="50" y="630" width="304" height="7" rx="3" fill="#32303e" stroke="none"/>
+<rect x="50" y="630" width="152" height="7" rx="3" fill="#c0acff" stroke="none"/>
+<circle cx="55" cy="676" r="5" fill="#c0acff"/>
+<text x="68" y="682" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">Profile configured</text>
+<rect x="272" y="657" width="82" height="38" rx="10" fill="#c0acff" stroke="#c0acff"/>
+<text x="313" y="682" font-size="16" font-weight="600" fill="#211634" text-anchor="middle">Send</text>
+<rect x="386" y="467" width="344" height="247" rx="18" fill="#17171f" stroke="#32313f"/>
+<rect x="406" y="488" width="49" height="49" rx="14" fill="#302743" stroke="none"/>
+<text x="430" y="520" font-size="20" font-weight="700" fill="#c0acff" text-anchor="middle">02</text>
+<text x="469" y="508" font-size="21" font-weight="700" fill="#f3f2fa" text-anchor="start">Iris</text>
+<text x="469" y="533" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">DEMO2…00002</text>
+<text x="709" y="513" font-size="22" font-weight="600" fill="#f3f2fa" text-anchor="end">$680.00</text>
+<rect x="406" y="553" width="304" height="1" rx="0" fill="#32313f" stroke="none"/>
+<text x="406" y="583" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">SOL</text>
+<text x="406" y="609" font-size="21" font-weight="600" fill="#f3f2fa" text-anchor="start">5</text>
+<text x="498" y="583" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">CHEN</text>
+<text x="498" y="609" font-size="21" font-weight="600" fill="#f3f2fa" text-anchor="start">36,000</text>
+<text x="710" y="583" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="end">CHEN share</text>
+<text x="710" y="609" font-size="19" font-weight="600" fill="#f3f2fa" text-anchor="end">30%</text>
+<rect x="406" y="630" width="304" height="7" rx="3" fill="#32303e" stroke="none"/>
+<rect x="406" y="630" width="91.2" height="7" rx="3" fill="#c0acff" stroke="none"/>
+<circle cx="411" cy="676" r="5" fill="#c0acff"/>
+<text x="424" y="682" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">Profile configured</text>
+<rect x="628" y="657" width="82" height="38" rx="10" fill="#c0acff" stroke="#c0acff"/>
+<text x="669" y="682" font-size="16" font-weight="600" fill="#211634" text-anchor="middle">Send</text>
+<rect x="742" y="467" width="344" height="247" rx="18" fill="#17171f" stroke="#32313f"/>
+<rect x="762" y="488" width="49" height="49" rx="14" fill="#302743" stroke="none"/>
+<text x="786" y="520" font-size="20" font-weight="700" fill="#c0acff" text-anchor="middle">03</text>
+<text x="825" y="508" font-size="21" font-weight="700" fill="#f3f2fa" text-anchor="start">Orion</text>
+<text x="825" y="533" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">DEMO3…00003</text>
+<text x="1065" y="513" font-size="22" font-weight="600" fill="#f3f2fa" text-anchor="end">$370.00</text>
+<rect x="762" y="553" width="304" height="1" rx="0" fill="#32313f" stroke="none"/>
+<text x="762" y="583" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">SOL</text>
+<text x="762" y="609" font-size="21" font-weight="600" fill="#f3f2fa" text-anchor="start">2.5</text>
+<text x="854" y="583" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">CHEN</text>
+<text x="854" y="609" font-size="21" font-weight="600" fill="#f3f2fa" text-anchor="start">24,000</text>
+<text x="1066" y="583" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="end">CHEN share</text>
+<text x="1066" y="609" font-size="19" font-weight="600" fill="#f3f2fa" text-anchor="end">20%</text>
+<rect x="762" y="630" width="304" height="7" rx="3" fill="#32303e" stroke="none"/>
+<rect x="762" y="630" width="60.8" height="7" rx="3" fill="#c0acff" stroke="none"/>
+<circle cx="767" cy="676" r="5" fill="#c0acff"/>
+<text x="780" y="682" font-size="16" font-weight="400" fill="#b8b6cc" text-anchor="start">Profile configured</text>
+<rect x="984" y="657" width="82" height="38" rx="10" fill="#c0acff" stroke="#c0acff"/>
+<text x="1025" y="682" font-size="16" font-weight="600" fill="#211634" text-anchor="middle">Send</text>
+</svg>
